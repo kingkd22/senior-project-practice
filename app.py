@@ -1,0 +1,6 @@
+print("Senior Project Developer Profile")
+print()
+print("Name: Kingston Davies")
+print("Major: Computer Science")
+print("Technology Interest: Applied artificial intelligence")
+print("Senior Project Skill Goal: Design and test reliable APIs for full-stack applications")
